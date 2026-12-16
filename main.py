@@ -22,6 +22,7 @@ EXCUSE = (
 )
 
 assert len(EXCUSE) <= 120
+assert "\n" not in EXCUSE, "exactly one line of text"
 
 
 def go() -> None:
